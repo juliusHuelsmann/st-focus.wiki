@@ -7,7 +7,7 @@ git format-patch [versionst] --stdout >> st-focus-20230610-st-0.9.diff`
 
 Example:
 ```
-git format-patch 68d1ad9b54e952e3079356aeab8ab37e44c56c2c --stdout >> st-focus-20200731-43a395a.diff
+git format-patch 68d1ad9b54e952e3079356aeab8ab37e44c56c2c --stdout >> st-focus-20230610-68d1ad9.diff
 ```
 - Ideally release to "main" version in st repo ("productive use").
 
